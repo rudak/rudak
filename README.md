@@ -27,9 +27,6 @@ Senior web dev from France. PHP/Symfony by day, tinkering with servers, tiny com
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=rudak&theme=tokyonight" alt="Contribution streak" />
 </p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rudak&theme=tokyonight&no-frame=true&row=1&column=7" alt="Trophies" />
-</p>
 
 ## 📫 Find me
 
